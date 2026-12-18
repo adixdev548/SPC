@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 09-10: Variables, Constants, Naming Conventions & Scope
+================================================================================
+
+1. WHAT WE DO:
+   Declare variables of different data types and constants using proper naming conventions (camelCase / snake_case) and demonstrate global, function-local, and block scope.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_09_10_variables_constants_scope.c
+   - Concepts & Tools    : int, float, char data types, const keyword, global variables, local variables, and nested { } block scopes.
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_09_10_variables_constants_scope.c -o Lab_09_10_variables_constants_scope
+   ./Lab_09_10_variables_constants_scope
+================================================================================

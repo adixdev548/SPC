@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 15-16: Ternary Operator & Type Casting
+================================================================================
+
+1. WHAT WE DO:
+   Find the largest among three numbers without if-else, and explicitly convert values between int, float, and char.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_15_16_ternary_and_typecasting.c
+   - Concepts & Tools    : Nested ternary conditional operator (? :), and explicit type casting ((float), (int), (char)).
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_15_16_ternary_and_typecasting.c -o Lab_15_16_ternary_and_typecasting
+   ./Lab_15_16_ternary_and_typecasting
+================================================================================

@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 29-30: Switch-Case for Vowel/Consonant & Number Sign
+================================================================================
+
+1. WHAT WE DO:
+   Check if an input character is a vowel or consonant, and classify a number as positive, negative, or zero using switch-case.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_29_30_switch_vowel_and_sign.c
+   - Concepts & Tools    : switch-case fall-through grouping for vowels (a, e, i, o, u) and relational sign expression ((num > 0) - (num < 0)) inside switch().
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_29_30_switch_vowel_and_sign.c -o Lab_29_30_switch_vowel_and_sign
+   ./Lab_29_30_switch_vowel_and_sign
+================================================================================

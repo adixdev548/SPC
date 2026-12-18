@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 03-04: Hello, C! with Comments & Basic Syntax
+================================================================================
+
+1. WHAT WE DO:
+   Print "Hello, C!" on the console while demonstrating single-line and multi-line comments and basic C program syntax.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_03_04_hello_c.c
+   - Concepts & Tools    : Single-line comments (//), multi-line block comments (/* ... */), <stdio.h>, main(), and printf().
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_03_04_hello_c.c -o Lab_03_04_hello_c
+   ./Lab_03_04_hello_c
+================================================================================

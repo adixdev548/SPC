@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 19-20: Grade Calculation (if-else) & Remarks (switch-case)
+================================================================================
+
+1. WHAT WE DO:
+   Assign a letter grade based on input marks and print a descriptive performance remark corresponding to that grade.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_19_20_grades_ifelse_switch.c
+   - Concepts & Tools    : if / else-if ladder for range checking and switch-case with break statements for matching grade characters.
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_19_20_grades_ifelse_switch.c -o Lab_19_20_grades_ifelse_switch
+   ./Lab_19_20_grades_ifelse_switch
+================================================================================

@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 25-26: Count Digits & Reverse a Number
+================================================================================
+
+1. WHAT WE DO:
+   Count the total number of digits in an integer and construct its reversed number.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_25_26_count_digits_reverse.c
+   - Concepts & Tools    : while loop, remainder extraction (temp % 10), place-value shifting (reversed * 10 + digit), and long long data type.
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_25_26_count_digits_reverse.c -o Lab_25_26_count_digits_reverse
+   ./Lab_25_26_count_digits_reverse
+================================================================================

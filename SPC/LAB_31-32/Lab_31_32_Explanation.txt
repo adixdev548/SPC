@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 31-32: Right-Angled Triangle Star Patterns
+================================================================================
+
+1. WHAT WE DO:
+   Print two 6-row asterisk patterns: (a) a left-aligned right triangle and (b) a right-aligned right triangle.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_31_32_star_patterns.c
+   - Concepts & Tools    : Nested for loops (outer loop for rows, inner loops for leading spaces and '*' characters).
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_31_32_star_patterns.c -o Lab_31_32_star_patterns
+   ./Lab_31_32_star_patterns
+================================================================================

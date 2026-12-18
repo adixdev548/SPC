@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 27-28: Generate Fibonacci Series
+================================================================================
+
+1. WHAT WE DO:
+   Generate and display the Fibonacci sequence (0, 1, 1, 2, 3, 5, ...) up to n terms.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_27_28_fibonacci_series.c
+   - Concepts & Tools    : for loop and iterative state-swapping variables (first, second, next).
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_27_28_fibonacci_series.c -o Lab_27_28_fibonacci_series
+   ./Lab_27_28_fibonacci_series
+================================================================================

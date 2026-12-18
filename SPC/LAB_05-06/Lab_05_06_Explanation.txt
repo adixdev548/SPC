@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 05-06: Macros & Preprocessor Directives
+================================================================================
+
+1. WHAT WE DO:
+   Define symbolic constants and parameterized macros to compute the area of a circle, while demonstrating how comments disable code during compilation.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_05_06_macros_preprocessor.c
+   - Concepts & Tools    : Preprocessor directives (#include, #define), object-like macro (PI), function-like macro (CIRCLE_AREA(r)), and comments.
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_05_06_macros_preprocessor.c -o Lab_05_06_macros_preprocessor
+   ./Lab_05_06_macros_preprocessor
+================================================================================

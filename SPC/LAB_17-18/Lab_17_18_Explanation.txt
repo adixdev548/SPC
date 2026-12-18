@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 17-18: Evaluate Physics & Algebraic Equations
+================================================================================
+
+1. WHAT WE DO:
+   Evaluate four formulas: V = u + at, S = ut + 0.5*a*t^2, T = 2a + sqrt(b + 9c), and H = sqrt(b^2 + p^2).
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_17_18_evaluate_equations.c
+   - Concepts & Tools    : <math.h> library function sqrt(), double-precision floating-point variables (%lf), and arithmetic operator precedence.
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_17_18_evaluate_equations.c -o Lab_17_18_evaluate_equations -lm
+   ./Lab_17_18_evaluate_equations
+================================================================================

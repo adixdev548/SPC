@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 21-22: Sum of First n Natural Numbers (while Loop)
+================================================================================
+
+1. WHAT WE DO:
+   Calculate and display the sum of the first n natural numbers (1 + 2 + ... + n).
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_21_22_sum_natural_while.c
+   - Concepts & Tools    : Entry-controlled while loop, loop counter variable, and accumulator variable (sum += i).
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_21_22_sum_natural_while.c -o Lab_21_22_sum_natural_while
+   ./Lab_21_22_sum_natural_while
+================================================================================

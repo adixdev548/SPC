@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 01-02: Hello, World! & Environment Setup
+================================================================================
+
+1. WHAT WE DO:
+   Set up the C compiler (GCC) and IDE, understand C program structure, preprocessors, and compilation flow, and display "Hello, World!" on the screen.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_01_02_hello_world.c
+   - Concepts & Tools    : #include <stdio.h>, main() entry-point function, printf(), and return 0.
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_01_02_hello_world.c -o Lab_01_02_hello_world
+   ./Lab_01_02_hello_world
+================================================================================

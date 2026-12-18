@@ -1,0 +1,17 @@
+================================================================================
+COURSE: 26CSE0105 - Structured Programming Concepts (Chitkara University)
+Lab 23-24: Check Armstrong Number (for Loop)
+================================================================================
+
+1. WHAT WE DO:
+   Check whether an input integer equals the sum of its digits each raised to the power of the total number of digits.
+
+2. WHAT WE USE:
+   - Language & Compiler : C (ISO C99/C11) compiled with GCC
+   - Source File         : Lab_23_24_armstrong_for.c
+   - Concepts & Tools    : for loops, modulus (%) and integer division (/ 10) for digit extraction, and pow() / round() from <math.h>.
+
+3. HOW TO COMPILE & RUN:
+   gcc Lab_23_24_armstrong_for.c -o Lab_23_24_armstrong_for -lm
+   ./Lab_23_24_armstrong_for
+================================================================================
